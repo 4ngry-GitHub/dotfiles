@@ -1,0 +1,6 @@
+# aliases
+
+alias git-pull='git pull origin $(git branch --show-current)'
+alias envactivate='. ./env/bin/activate'
+alias venvactivate='. /venv/bin/activate'
+alias awslocal='aws --endpoint-url=http://localhost:4566'
