@@ -2,8 +2,8 @@
 
 set -e
 
-DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 HOME_DIR="$HOME"
+DOTFILES_DIR="$HOME/dotfiles"
 
 # * backup
 backup_file() {
